@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ritu Singh | Portfolio</title>
+  <meta name="description" content="Portfolio of Ritu Singh – B.Tech CSE Data Science student at VIT Vellore. Explore my skills, projects, hobbies, and learning journey." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="brand-dot"></span>
+      <span>RS</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#learning">Learning</a></li>
+
+      <li><a href="#hobbies">Hobbies</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-btn" id="themeToggle" title="Toggle theme">🌙</button>
+      <button class="hire-btn">Hire Me</button>
+    </div>
+    <button class="hamburger" id="hamburger">☰</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="about">
+    <div class="hero-bg-orbs">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="orb orb3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="badge-row">
+          <span class="badge">👩‍💻 CSE | Data Science</span>
+          <span class="badge badge-green">🎓 VIT Vellore</span>
+        </div>
+        <h1>Hi, I'm <span class="gradient-text">Ritu Singh</span> 👋</h1>
+        <p class="hero-sub">
+          B.Tech student passionate about <span class="highlight">Data Science</span> &
+          <span class="highlight">Data Analytics</span> — turning raw data into meaningful insights.
+          Always curious, always growing, and <span class="highlight">ready to learn something new</span> every single day. 🚀
+        </p>
+
+        <div class="hero-cta">
+          <a href="#skills" class="btn-primary">Explore Skills</a>
+          <a href="#contact" class="btn-outline">Get In Touch</a>
+        </div>
+      </div>
+
+      <!-- AVATAR -->
+      <div class="av-hero">
+        <div class="av-circle-wrap">
+          <div class="av-circle-ring">
+            <div class="av-circle">👩‍🎓</div>
+          </div>
+          <span class="av-fbadge fb-top">Python 🐍</span>
+          <span class="av-fbadge fb-right">Java ☕</span>
+          <span class="av-fbadge fb-bottom">DSA ⚡</span>
+          <span class="av-fbadge fb-left">C++ 🔷</span>
+        </div>
+        <p class="av-role">B.Tech CSE · Data Science</p>
+        <p class="av-college">🎓 VIT Vellore</p>
+        <div class="av-status">
+          <span class="av-sdot"></span>
+          <span id="avTyping"></span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- KNOWLEDGE / SKILLS BLOCKS -->
+  <section class="section" id="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">💡 Knowledge Blocks</span>
+        <h2>What I <span class="gradient-text">Know</span></h2>
+        <p class="section-desc">Languages and concepts I'm confident with</p>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-card" data-lang="daa">
+          <div class="skill-icon">🧠</div>
+          <h3>DAA</h3>
+          <p>Greedy algorithms, divide &amp; conquer, backtracking, complexity analysis</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+          <div class="skill-tags"><span>Greedy</span><span>D&amp;C</span><span>Backtracking</span></div>
+        </div>
+
+        <div class="skill-card" data-lang="dsa">
+          <div class="skill-icon">⚡</div>
+          <h3>DSA</h3>
+          <p>Arrays, linked lists, trees, graphs, sorting, searching, dynamic programming</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+          <div class="skill-tags"><span>Trees</span><span>Graphs</span><span>DP</span><span>Sorting</span></div>
+        </div>
+
+        <div class="skill-card" data-lang="java">
+          <div class="skill-icon">☕</div>
+          <h3>Java</h3>
+          <p>Object-oriented programming, collections, JDBC, file handling</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+          <div class="skill-tags"><span>OOP</span><span>Collections</span><span>JDBC</span></div>
+        </div>
+
+        <div class="skill-card" data-lang="c">
+          <div class="skill-icon">⚙️</div>
+          <h3>C Language</h3>
+          <p>Pointers, memory management, structures, file I/O, low-level programming</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:82%"></div></div>
+          <div class="skill-tags"><span>Pointers</span><span>Structs</span><span>Memory</span></div>
+        </div>
+
+        <div class="skill-card" data-lang="cpp">
+          <div class="skill-icon">🔷</div>
+          <h3>C++</h3>
+          <p>STL, templates, competitive programming, object-oriented design</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
+          <div class="skill-tags"><span>STL</span><span>Templates</span><span>OOP</span></div>
+        </div>
+
+        <div class="skill-card" data-lang="python">
+          <div class="skill-icon">🐍</div>
+          <h3>Python</h3>
+          <p>Data analysis, scripting, automation, pandas, numpy, matplotlib</p>
+          <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+          <div class="skill-tags"><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>OOP</span></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CURRENTLY LEARNING -->
+  <section class="section section-alt" id="learning">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">🚀 Currently Exploring</span>
+        <h2>What I'm <span class="gradient-text">Learning</span></h2>
+        <p class="section-desc">New technologies on my radar right now</p>
+      </div>
+      <div class="learning-grid">
+
+        <div class="learn-card">
+          <div class="learn-icon">🌐</div>
+          <div class="learn-info">
+            <h4>Web Development</h4>
+            <p>HTML, CSS, JavaScript — building interactive and responsive web pages</p>
+            <div class="progress-bar"><div class="progress-fill" style="--w:70%"></div></div>
+            <span class="progress-label">70% — Actively Building</span>
+          </div>
+        </div>
+
+        <div class="learn-card">
+          <div class="learn-icon">📊</div>
+          <div class="learn-info">
+            <h4>Data Analysis & Visualization</h4>
+            <p>Power BI, Tableau, Seaborn, storytelling with data</p>
+            <div class="progress-bar"><div class="progress-fill" style="--w:55%"></div></div>
+            <span class="progress-label">55% — Exploring</span>
+          </div>
+        </div>
+
+        <div class="learn-card">
+          <div class="learn-icon">🗄️</div>
+          <div class="learn-info">
+            <h4>SQL & Databases</h4>
+            <p>MySQL, complex queries, normalization, relational database design</p>
+            <div class="progress-bar"><div class="progress-fill" style="--w:65%"></div></div>
+            <span class="progress-label">65% — Practicing</span>
+          </div>
+        </div>
+
+        <div class="learn-card">
+          <div class="learn-icon">🔗</div>
+          <div class="learn-info">
+            <h4>Deep Learning (Basics)</h4>
+            <p>Neural networks, TensorFlow intro, CNN fundamentals</p>
+            <div class="progress-bar"><div class="progress-fill" style="--w:30%"></div></div>
+            <span class="progress-label">30% — Just Started</span>
+          </div>
+        </div>
+
+        <div class="learn-card">
+          <div class="learn-icon">☁️</div>
+          <div class="learn-info">
+            <h4>Cloud Basics (AWS)</h4>
+            <p>S3, EC2, fundamentals of cloud architecture and deployment</p>
+            <div class="progress-bar"><div class="progress-fill" style="--w:25%"></div></div>
+            <span class="progress-label">25% — Beginner</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- HOBBIES -->
+  <section class="section section-alt" id="hobbies">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">🎉 Beyond Code</span>
+        <h2>My <span class="gradient-text">Hobbies</span></h2>
+        <p class="section-desc">Things that keep me energized and creative</p>
+      </div>
+      <div class="hobbies-grid">
+
+        <div class="hobby-card">
+          <div class="hobby-top">
+            <span class="hobby-emoji">🏐</span>
+            <h4>Volleyball</h4>
+            <span class="hobby-arrow">›</span>
+          </div>
+          <p class="hobby-desc">I love playing volleyball — it teaches me teamwork, quick reflexes, and the thrill of a good rally. Always up for a match!</p>
+        </div>
+
+        <div class="hobby-card">
+          <div class="hobby-top">
+            <span class="hobby-emoji">🎬</span>
+            <h4>Content Creation</h4>
+            <span class="hobby-arrow">›</span>
+          </div>
+          <p class="hobby-desc">Creating reels, edits, and short-form content. I enjoy storytelling through visuals and sharing ideas with the world.</p>
+        </div>
+
+        <div class="hobby-card">
+          <div class="hobby-top">
+            <span class="hobby-emoji">✈️</span>
+            <h4>Travelling</h4>
+            <span class="hobby-arrow">›</span>
+          </div>
+          <p class="hobby-desc">Exploring new places, tasting different foods, and collecting memories. Every trip adds a new story to my life.</p>
+        </div>
+
+        <div class="hobby-card">
+          <div class="hobby-top">
+            <span class="hobby-emoji">🎨</span>
+            <h4>Digital Art</h4>
+            <span class="hobby-arrow">›</span>
+          </div>
+          <p class="hobby-desc">Sketching UI concepts and characters digitally. Art is how I think visually — it makes me a better designer too.</p>
+        </div>
+
+        <div class="hobby-card" onclick="this.classList.toggle('open')">
+          <div class="hobby-top">
+            <span class="hobby-emoji">📝</span>
+            <h4>Journaling</h4>
+            <span class="hobby-arrow">›</span>
+          </div>
+          <p class="hobby-desc">Writing daily thoughts, goals, and reflections. Journaling keeps me grounded and helps me track how far I've come.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">💌 Get In Touch</span>
+        <h2>Let's <span class="gradient-text">Connect</span></h2>
+        <p class="section-desc">Open to internships, collaborations, and cool projects!</p>
+      </div>
+      <div class="contact-wrapper">
+        <div class="contact-info">
+          <div class="contact-item">
+            <span class="contact-icon">🎓</span>
+            <div>
+              <strong>Institution</strong>
+              <p>VIT Vellore – B.Tech CSE (Data Science)</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <strong>Location</strong>
+              <p>Vellore, Tamil Nadu, India</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">💼</span>
+            <div>
+              <strong>Open For</strong>
+              <p>Internships · Projects · Collaborations</p>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-btn" title="GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              GitHub
+            </a>
+            <a href="#" class="social-btn" title="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+              LinkedIn
+            </a>
+            <a href="#" class="social-btn" title="Email">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+              Email
+            </a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Say hello! 👋" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary" style="width:100%">Send Message 🚀</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-content">
+      <span>Made with ❤️ by <strong>Ritu Singh</strong> · VIT Vellore · 2024</span>
+      <span class="footer-tag">B.Tech CSE – Data Science</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
